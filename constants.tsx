@@ -3,6 +3,20 @@ import { Project, Experience, SkillCategory, CodingStat } from './types';
 
 export const TIMELINE_EVENTS: Experience[] = [
   {
+    id: 'Hitachi Digital',
+    type: 'work',
+    role: 'Engineer | GCP Cloud AI Engineer',
+    company: 'Hitachi Digital',
+    period: 'April 2026 – Present',
+    location: 'Nagpur, India',
+    highlights: [
+      'Orchestrating AI integration strategies within AWS infrastructure to optimize high-scale hospitality operations.',
+      'Analyzing complex datasets to drive product-led growth and identify architectural efficiencies.',
+      'Implementing automated system health monitoring frameworks for global cloud services.',
+      'Bridging technical engineering and product vision to deliver data-informed roadmaps.'
+    ]
+  },
+  {
     id: 'hotelkey-work',
     type: 'work',
     role: 'Product Analyst | Cloud & Automation',
@@ -136,7 +150,7 @@ export const PROJECTS: Project[] = [
 
 export const SKILL_CATEGORIES: SkillCategory[] = [
   {
-    title: 'AI Systems Engineering',
+    title: 'AI Engineering',
     skills: ['Generative AI', 'LangChain', 'RAG Pipelines', 'LLM Orchestration', 'Python', 'FastAPI']
   },
   {
